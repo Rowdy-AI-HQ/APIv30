@@ -1,15 +1,18 @@
 {
   "name": "apiv30",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "description": "APIv30 - the Rowdy runner by Jayden Imel. Runs real jobs, including the Rowdy AI module chat job.",
   "type": "module",
-  "description": "APIv30 — the Rowdy runner.",
-  "author": "Jayden Imel <palmyflask@outlook.com>",
-  "homepage": "https://palmyflask.github.io/Rowdy-Website/",
-  "repository": { "type": "git", "url": "https://github.com/palmyflask/APIv30.git" },
-  "bin": { "rowdy-run": "src/index.js" },
+  "main": "src/runner.js",
   "scripts": {
-    "start": "node src/index.js health",
-    "check": "node --check src/index.js && node --check src/runner.js"
-  }
+    "start": "node src/index.js",
+    "serve": "node src/index.js serve",
+    "chat": "node src/index.js chat",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "rowdy": "github:palmyflask/Rowdy"
+  },
+  "engines": { "node": ">=18" }
 }
