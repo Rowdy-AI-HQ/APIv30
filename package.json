@@ -1,0 +1,15 @@
+{
+  "name": "apiv30",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "APIv30 — the Rowdy runner.",
+  "author": "Jayden Imel <palmyflask@outlook.com>",
+  "homepage": "https://palmyflask.github.io/Rowdy-Website/",
+  "repository": { "type": "git", "url": "https://github.com/palmyflask/APIv30.git" },
+  "bin": { "rowdy-run": "src/index.js" },
+  "scripts": {
+    "start": "node src/index.js health",
+    "check": "node --check src/index.js && node --check src/runner.js"
+  }
+}
