@@ -2,7 +2,7 @@
 
 **APIv30** is the Rowdy runner, owned by Jayden Imel. It runs real jobs
 against the live Rowdy ecosystem — including a **chat job that imports
-and runs the Rowdy AI module** (`github:palmyflask/Rowdy`, installed as
+and runs the Rowdy AI module** (`github:Rowdy-AI-HQ/Rowdy`, installed as
 the `rowdy` dependency).
 
 ## Jobs
@@ -56,13 +56,7 @@ Upstreams are configurable: `APIV2_BASE_URL`, `APIV3_BASE_URL`.
 
 ## Rowdy ecosystem
 
-- Website: [Rowdy-Website](https://github.com/palmyflask/Rowdy-Website) · [Live site](https://palmyflask.github.io/Rowdy-Website/)
-- App: [Card-a-Rowt](https://github.com/palmyflask/Card-a-Rowt)
-- Cloudflare service: [APIv2](https://github.com/palmyflask/APIv2)
-- Gateway: [APIv3](https://github.com/palmyflask/APIv3)
-- Runner: [APIv30](https://github.com/palmyflask/APIv30)
-- AI module: [Rowdy](https://github.com/palmyflask/Rowdy)
-
-## Owner
-
-Jayden Imel · [github.com/palmyflask](https://github.com/palmyflask) · palmyflask@outlook.com
+- Website: [Rowdy-Website](https://github.com/Rowdy-AI-HQ/Rowdy-Website) · [Live site](https://rowdy-ai-hq.github.io/Rowdy-Website/)
+- App: [Card-a-Rowt](https://github.com/Rowdy-AI-HQ/Card-a-Rowt)
+- Cloudflare service: [APIv2](https://github.com/Rowdy-AI-HQ/APIv2)
+- Gateway: [APIv3](https://github.com/Rowdy-AI-HQ/APIv3)
